@@ -2,6 +2,87 @@
   "pendientes": [],
   "historial": [
     {
+      "id": "ped-1796597207359",
+      "codigo": "#65x2,4x1,36x1,78x1,3x1,33x1,16x2,47x1,49x1,8x1",
+      "fecha": "2026-12-06T22:46:47.359Z",
+      "estado": "confirmado",
+      "origen": "panel",
+      "total": 129000,
+      "items": [
+        {
+          "productoId": "luca-chardonnay",
+          "indice": 65,
+          "nombre": "Luca Wines Luca · Chardonnay",
+          "cantidad": 2,
+          "precio": 20000
+        },
+        {
+          "productoId": "pasarisa-pasarisa-2",
+          "indice": 4,
+          "nombre": "Pasarisa Pasarisa · Torrontes",
+          "cantidad": 1,
+          "precio": 12000
+        },
+        {
+          "productoId": "la-posta-la-posta-rosado",
+          "indice": 36,
+          "nombre": "La Posta La Posta Rosado · Rosado",
+          "cantidad": 1,
+          "precio": 12000
+        },
+        {
+          "productoId": "catena-zapata-dv-catena",
+          "indice": 78,
+          "nombre": "Catena Zapata DV. Catena · Pinot Noir-Pinot Noir",
+          "cantidad": 1,
+          "precio": 12000
+        },
+        {
+          "productoId": "catena-zapata-dv-catena-3",
+          "indice": 3,
+          "nombre": "Catena Zapata DV. Catena · Chardonnay",
+          "cantidad": 1,
+          "precio": 10000
+        },
+        {
+          "productoId": "catena-zapata-saint-felicien-malbec",
+          "indice": 33,
+          "nombre": "Catena Zapata Saint Felicien · Malbec",
+          "cantidad": 1,
+          "precio": 6000
+        },
+        {
+          "productoId": "catena-zapata-nicasia",
+          "indice": 16,
+          "nombre": "Catena Zapata Nicasia · Blancs de Blancs",
+          "cantidad": 2,
+          "precio": 5000
+        },
+        {
+          "productoId": "catena-zapata-nicasia-malbec",
+          "indice": 47,
+          "nombre": "Catena Zapata Nicasia · Malbec",
+          "cantidad": 1,
+          "precio": 5000
+        },
+        {
+          "productoId": "catena-zapata-alamos-moscatel-de-alejandria",
+          "indice": 49,
+          "nombre": "Catena Zapata Alamos · Moscatel de Alejandría",
+          "cantidad": 1,
+          "precio": 4000
+        },
+        {
+          "productoId": "catena-zapata-catena-apellation-vista-flores",
+          "indice": 8,
+          "nombre": "Catena Zapata Catena Apellation Vista Flores · Malbec",
+          "cantidad": 1,
+          "precio": 18000
+        }
+      ],
+      "avisos": []
+    },
+    {
       "id": "ped-1794098158361",
       "codigo": "#32x1,31x4,45x4,46x3,3x1",
       "fecha": "2026-11-08T00:35:58.361Z",
