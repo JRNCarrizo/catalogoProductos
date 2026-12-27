@@ -1,7 +1,33 @@
 {
-  "actualizado": "2026-12-27T17:50:21.588Z",
+  "actualizado": "2026-12-27T17:55:54.837Z",
   "moneda": "ARS",
   "productos": [
+    {
+      "id": "catena-zapata-nicasia-extra-brut",
+      "nombre": "Nicasia Extra Brut",
+      "bodega": "Catena Zapata",
+      "tipo": "Espumante",
+      "variedad": "Extra Brut",
+      "anio": null,
+      "region": "Mendoza",
+      "precio": 12000,
+      "precioAnterior": null,
+      "precioCaja": null,
+      "volumenMl": 750,
+      "graduacion": 12.5,
+      "stock": 1,
+      "destacado": false,
+      "activo": true,
+      "codigoBarras": "",
+      "imagen": "img/catena-zapata-nicasia-extra-brut.png",
+      "descripcion": "Este espumante de alta gama refleja la elegancia y el terroir de altura de la familia Catena. Presenta una burbuja fina y persistente con una acidez equilibrada que lo convierte en una opción sofisticada para cualquier celebración.",
+      "notas": [
+        "frutos rojos frescos",
+        "notas de levadura",
+        "cítricos vibrantes"
+      ],
+      "maridaje": "sushi, frutos de mar, quesos de pasta blanda, entradas frescas"
+    },
     {
       "id": "catena-zapata-saint-felicien-rose",
       "nombre": "Saint felicien Rose",
