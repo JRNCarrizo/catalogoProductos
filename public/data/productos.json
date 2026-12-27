@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T17:48:41.550Z",
+  "actualizado": "2026-12-27T17:50:21.588Z",
   "moneda": "ARS",
   "productos": [
     {
@@ -585,7 +585,7 @@
       "precio": 25000,
       "precioAnterior": null,
       "precioCaja": null,
-      "volumenMl": 1,
+      "volumenMl": 1500,
       "graduacion": 13.9,
       "stock": 2,
       "destacado": false,
